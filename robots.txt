@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /painel/
+Disallow: /api/
+Disallow: /nucleo/
+Allow: /
+
+# O site é uma única página: não há o que indexar além dela.

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF8FB">
+  <meta name="description" content="Vitrine de uma marca brasileira. Fale com a gente pelo WhatsApp.">
+  <title>Vitrine</title>
+  <link rel="stylesheet" href="assets/estilo.css">
+  <!-- dados-locais.js sempre antes do app.js: é o conteúdo de reserva -->
+  <script src="assets/dados-locais.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="pular-conteudo" href="#inicio">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho fixo: logo ou nome da marca + menu de âncoras -->
+  <header id="topo" class="topo">
+    <div class="topo__interno">
+      <a class="topo__marca" href="#inicio">
+        <span id="topo-logo" class="topo__logo" hidden></span>
+        <span id="topo-nome" class="topo__nome"></span>
+      </a>
+
+      <button id="menu-botao" class="menu-botao" type="button"
+              aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span class="menu-botao__barra" aria-hidden="true"></span>
+        <span class="menu-botao__barra" aria-hidden="true"></span>
+        <span class="menu-botao__barra" aria-hidden="true"></span>
+      </button>
+
+      <nav id="menu-principal" class="menu" aria-label="Menu principal">
+        <ul class="menu__lista">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#pecas">Peças</a></li>
+          <li><a href="#historia">História</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <div id="topo-whats" class="menu__acao"></div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Região de status: mostra carregamento e erros de forma acessível -->
+  <p id="aviso-status" class="aviso-status" role="status" aria-live="polite">Carregando conteúdo…</p>
+
+  <main>
+    <!-- Chamada principal -->
+    <section id="inicio" class="hero">
+      <div class="hero__interno">
+        <h1 id="hero-chamada" class="hero__titulo"></h1>
+        <p id="hero-subtitulo" class="hero__subtitulo"></p>
+        <div id="hero-botao" class="hero__botao"></div>
+      </div>
+    </section>
+
+    <!-- Grade de peças -->
+    <section id="pecas" class="secao">
+      <div class="secao__interno">
+        <div class="secao__cabecalho">
+          <h2 class="secao__titulo">Peças</h2>
+        </div>
+        <div id="lista-produtos" class="grade"></div>
+      </div>
+    </section>
+
+    <!-- História da marca (quebras de linha preservadas) -->
+    <section id="historia" class="secao secao--clara">
+      <div class="secao__interno">
+        <div class="secao__cabecalho">
+          <h2 class="secao__titulo">História</h2>
+        </div>
+        <p id="texto-historia" class="historia__texto"></p>
+      </div>
+    </section>
+
+    <!-- Depoimentos: só aparece se a marca ligar e houver depoimentos reais -->
+    <section id="depoimentos" class="secao" hidden>
+      <div class="secao__interno">
+        <div class="secao__cabecalho">
+          <h2 class="secao__titulo">Depoimentos</h2>
+        </div>
+        <div id="lista-depoimentos" class="grade grade--depoimentos"></div>
+      </div>
+    </section>
+
+    <!-- Dúvidas frequentes -->
+    <section id="duvidas" class="secao secao--clara">
+      <div class="secao__interno">
+        <div class="secao__cabecalho">
+          <h2 class="secao__titulo">Dúvidas frequentes</h2>
+        </div>
+        <div id="lista-duvidas" class="lista-duvidas"></div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="secao">
+      <div class="secao__interno">
+        <div class="secao__cabecalho">
+          <h2 class="secao__titulo">Contato</h2>
+        </div>
+        <div class="contato">
+          <div class="contato__item" id="contato-instagram">
+            <span class="contato__rotulo">Instagram</span>
+            <span class="contato__valor" data-valor></span>
+          </div>
+          <div class="contato__item" id="contato-email">
+            <span class="contato__rotulo">E-mail</span>
+            <span class="contato__valor" data-valor></span>
+          </div>
+          <div class="contato__item" id="contato-horario">
+            <span class="contato__rotulo">Horário de atendimento</span>
+            <span class="contato__valor" data-valor></span>
+          </div>
+          <div class="contato__item" id="contato-entrega">
+            <span class="contato__rotulo">Região de entrega</span>
+            <span class="contato__valor" data-valor></span>
+          </div>
+          <div class="contato__item" id="contato-pagamento">
+            <span class="contato__rotulo">Formas de pagamento</span>
+            <span class="contato__valor" data-valor></span>
+          </div>
+          <div id="contato-whats" class="contato__acao"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="rodape__interno">
+      <div class="rodape__bloco">
+        <p id="rodape-nome" class="rodape__nome"></p>
+        <p id="rodape-cnpj" class="rodape__cnpj" hidden></p>
+      </div>
+
+      <nav class="rodape__bloco" aria-label="Links do rodapé">
+        <ul class="rodape__lista">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#pecas">Peças</a></li>
+          <li><a href="#historia">História</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="rodape__bloco">
+        <div class="rodape__politicas">
+          <details class="politica">
+            <summary>Política de trocas e devoluções</summary>
+            <p id="politica-troca" class="politica__texto"></p>
+          </details>
+          <details class="politica">
+            <summary>Política de privacidade</summary>
+            <p id="politica-privacidade" class="politica__texto"></p>
+          </details>
+          <details class="politica">
+            <summary>Termos de uso</summary>
+            <p id="politica-termos" class="politica__texto"></p>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    <p class="rodape__creditos">
+      © <span id="rodape-ano"></span> <span id="rodape-ano-nome"></span>
+    </p>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp (escondido até saber se há número configurado) -->
+  <a id="whats-flutuante" class="zap-flutuante" href="#" hidden
+     aria-label="Falar no WhatsApp" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.5-.3-3 .8.8-2.9-.3-.5A8 8 0 0 1 12 4Zm-2.4 3.9c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 2 .8 2.4.7 2.9.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1-.7-.6-1.1-1.3-1.3-1.5-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.2-.5 0-.2 0-.3-.1-.5l-.6-1.4c-.1-.3-.3-.3-.5-.3h-.4Z"/>
+    </svg>
+  </a>
+</body>
+</html>
