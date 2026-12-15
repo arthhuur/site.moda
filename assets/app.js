@@ -325,7 +325,13 @@
 
   function renderDepoimentos(marca, depoimentos) {
     var secao = porId('depoimentos');
+    var itemMenu = porId('menu-depoimentos');
     var deveMostrar = marca.mostrar_depoimentos === true && depoimentos.length > 0;
+
+    // O link do menu acompanha a seção, para não apontar para uma área escondida.
+    if (itemMenu) {
+      itemMenu.hidden = !deveMostrar;
+    }
 
     if (!deveMostrar) {
       secao.hidden = true;
