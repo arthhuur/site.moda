@@ -235,7 +235,7 @@
     marca: {
       // --- Dados reais da marca (enviados pelo responsável) ---
       nome: 'Valente',
-      logo: '',
+      logo: 'assets/img/logo.png',
       chamada: 'Moda feminina que combina com você',
       subtitulo: 'Peças selecionadas com carinho. Escolha e finalize o pedido pelo WhatsApp.',
       historia: 'Um sonho que nasceu aos 15 anos, cresceu com coragem e hoje floresce neste mundo rosa e com muitos looks!\n\nBem-vinda à Valente! 💗',

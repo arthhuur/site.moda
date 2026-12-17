@@ -187,15 +187,15 @@
       var img = document.createElement('img');
       img.className = 'topo__logo-img';
       img.src = logo;
-      img.alt = '';
+      img.alt = nome;
       caixaLogo.appendChild(img);
       caixaLogo.hidden = false;
+      caixaNome.hidden = true;
     } else {
       caixaLogo.hidden = true;
+      caixaNome.hidden = false;
+      caixaNome.textContent = nome;
     }
-
-    caixaNome.hidden = false;
-    caixaNome.textContent = nome;
 
     var areaZap = porId('topo-whats');
     limpar(areaZap);

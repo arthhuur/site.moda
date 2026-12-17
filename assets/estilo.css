@@ -90,7 +90,7 @@ section[id], #inicio { scroll-margin-top: 84px; }
   text-decoration: none;
   color: var(--tinta);
 }
-.topo__logo-img { max-height: 40px; width: auto; display: block; }
+.topo__logo-img { max-height: 44px; width: auto; display: block; }
 .topo__nome { font-weight: 700; font-size: 1.1rem; letter-spacing: .01em; }
 
 /* Botão do menu no celular */
