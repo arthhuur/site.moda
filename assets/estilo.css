@@ -90,7 +90,13 @@ section[id], #inicio { scroll-margin-top: 84px; }
   text-decoration: none;
   color: var(--tinta);
 }
-.topo__logo-img { max-height: 64px; width: auto; display: block; border-radius: 10px; }
+.topo__logo-img {
+  max-height: 72px;
+  width: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(172, 54, 97, .22);
+}
 .topo__nome { font-weight: 700; font-size: 1.1rem; letter-spacing: .01em; }
 
 /* Botão do menu no celular */
@@ -514,11 +520,14 @@ section[id], #inicio { scroll-margin-top: 84px; }
  * Telas maiores: menu sempre visível, sem botão hambúrguer
  * ---------------------------------------------------------------------- */
 @media (min-width: 860px) {
+  .topo__interno { gap: 28px; }
+
   .menu-botao { display: none; }
 
   .menu {
     position: static;
     display: flex;
+    flex: 1;
     align-items: center;
     gap: 24px;
     padding: 0;
@@ -535,7 +544,7 @@ section[id], #inicio { scroll-margin-top: 84px; }
     font-weight: 500;
   }
   .menu__lista a:hover { color: var(--rosa-escuro); }
-  .menu__acao { margin: 0; }
+  .menu__acao { margin: 0 0 0 auto; }
   .grupo-zap { flex-direction: row; align-items: center; }
 }
 
