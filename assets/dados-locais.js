@@ -4,12 +4,20 @@
  * Este arquivo é só para APRESENTAÇÃO à cliente: mostra como a vitrine fica com
  * conteúdo preenchido (nomes, preços, cores, imagens).
  *
- * - Todos os dados abaixo são EXEMPLOS. Nada aqui é dado real da marca.
- * - As imagens (pasta assets/img) foram geradas por IA e já saem marcadas como
- *   exemplo. Servem apenas para dar a ideia visual — não são fotos da marca.
- * - O site real (pasta ../public_html) continua com os campos reservados
- *   ([NOME DA MARCA], [INSERIR FOTO DO PRODUTO], etc.) até a cliente enviar
- *   os dados dela.
+ * O QUE É REAL AQUI
+ * - O bloco "marca" (nome, história, WhatsApp, Instagram e e-mail) usa os dados
+ *   reais enviados pela cliente.
+ *
+ * O QUE É EXEMPLO
+ * - Os produtos, preços, tamanhos, cores, dúvidas e depoimentos continuam sendo
+ *   EXEMPLO. As fotos em assets/img foram geradas por IA e saem marcadas como
+ *   "sample/placeholder" — não são fotos da marca.
+ * - Horário, região de entrega, formas de pagamento e políticas ainda são
+ *   exemplos: a cliente precisa confirmar.
+ *
+ * O site real (pasta ../public_html) continua com os campos reservados
+ * ([NOME DA MARCA], [INSERIR FOTO DO PRODUTO], etc.) até a cliente enviar
+ * as fotos dos produtos.
  *
  * O formato é idêntico ao que a API (api/conteudo.php) devolve.
  */
@@ -225,17 +233,18 @@
     ok: true,
     reserva: true,
     marca: {
-      nome: 'MARCA EXEMPLO',
+      // --- Dados reais da marca (enviados pelo responsável) ---
+      nome: 'Valente',
       logo: '',
       chamada: 'Moda feminina que combina com você',
       subtitulo: 'Peças selecionadas com carinho. Escolha e finalize o pedido pelo WhatsApp.',
-      historia: 'História de exemplo. A cliente vai escrever aqui a história real da marca: como começou, quem está por trás e o que ela valoriza.\n\nEste texto serve apenas para mostrar como o bloco fica preenchido na vitrine.',
-      whatsapp_numero: '5500000000000',
+      historia: 'Um sonho que nasceu aos 15 anos, cresceu com coragem e hoje floresce neste mundo rosa e com muitos looks!\n\nBem-vinda à Valente! 💗',
+      whatsapp_numero: '5511983123267',
       whatsapp_mensagem: 'Olá! Vim pelo site e gostaria de saber mais sobre: {produto}',
       texto_botao_hero: 'Falar no WhatsApp',
       texto_botao_produto: 'Pedir pelo WhatsApp',
-      instagram: '@marca.exemplo',
-      email: 'contato@exemplo.com.br',
+      instagram: '@valente__modafeminina',
+      email: 'valentemodafem@gmail.com',
       horario: 'Seg. a sex., das 9h às 18h',
       regiao_entrega: 'Todo o Brasil (envio pelos Correios)',
       formas_pagamento: 'Pix, cartão de crédito e boleto',
